@@ -8,25 +8,29 @@ This homepage is designed to provide a comprehensive overview of my professional
 
 ## Features
 
-- **Who am I**: A brief introduction about myself and my professional interests.
-- **Curriculum**: Details about my academic background, including degrees, certifications, and relevant coursework.
-- **Projects**: A rundown of my professional projects and achievements.
-- **Photos**: A photo's collection of great moments of my life.
-- **Contact Information**: How to get in touch with me for professional inquiries.
+- **Profile**: research focus and interests.
+- **Selected research**: featured projects with illustrative figures.
+- **Publications**: papers, preprints and presentations with DOIs.
+- **Experience**: education, work and awards.
+- **Contact**: email and links to Google Scholar, ORCID, Lattes, LinkedIn and GitHub.
 
 ## Technology Stack
 
-This website is built with the following technologies:
+Plain static HTML, CSS and JavaScript — no build step. GitHub Pages serves the repository root as-is.
 
-- HTML5
-- CSS3
-- JavaScript
+- `index.html` — the whole page
+- `assets/css/style.css` — styles
+- `assets/js/lorenz.js` — hero attractors with the bifurcation strip
+- `assets/js/eeg.js` — synthetic EEG traces between sections
+- `assets/js/figures.js` — computed figures for the research projects
+
+To preview locally: `python3 -m http.server` and open http://localhost:8000.
 
 ## How to View
 
 My curriculum vitae is hosted on GitHub Pages and can be accessed at the following URL:
 
-In progress
+https://artpedro.github.io/homepage/
 
 Feel free to visit the link to learn more about my professional background and experiences.
 
