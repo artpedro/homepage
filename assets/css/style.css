@@ -89,7 +89,9 @@ a:focus-visible { outline: 1px solid var(--accent); outline-offset: 4px; }
 .profile h2, .section-heading h2, .applied h2, .contact h2 { font: 400 clamp(35px, 4.2vw, 62px)/1.02 var(--serif); letter-spacing: -.035em; margin: 0; }
 .profile-body > p { max-width: 600px; margin: 28px 0 0; font-size: 16px; line-height: 1.8; }
 .profile-body > p.tools { margin-top: 18px; font-size: 13px; line-height: 1.6; color: var(--muted); }
-.portrait { display: block; width: min(180px, 100%); aspect-ratio: 4 / 5; object-fit: cover; margin-top: 24px; }
+.portrait { display: block; width: min(180px, 100%); aspect-ratio: 4 / 5; object-fit: cover; margin-top: 24px;
+  /* Softened colour so the photo sits in the paper-and-green palette */
+  filter: saturate(.55) sepia(.08) contrast(1.02); }
 .portrait[hidden] { display: none; }
 .contact-place { margin: 14px 0 0; font-size: 12px; color: var(--muted); }
 .interest-list { grid-column: 2; grid-row: 1 / span 2; border-top: 1px solid var(--line); }
